@@ -1,0 +1,15 @@
+HTML, CSS & JavaScript Practical Assignment
+Total: 10 Questions
+Section A – HTML
+1. Create a webpage with a heading, paragraph, image and footer.
+2. Create a personal portfolio page with your name, photo, hobbies and education.
+3. Create a student registration form with name, email, password, gender and skills.
+Section B – CSS
+4. Create a webpage demonstrating different CSS selectors and text styling.
+5. Design a navigation bar with hover effects.
+6. Create a responsive card layout using CSS Flexbox or Grid.
+Section C – JavaScript
+7. Declare variables of different data types and display their values.
+8. Create a calculator using JavaScript that performs basic arithmetic operations.
+9. Write a program using conditions and loops to check grades and print multiplication tables.
+10. Create a To-Do List application with add, delete and complete task functionality.
