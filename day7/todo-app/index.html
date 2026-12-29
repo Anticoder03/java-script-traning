@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</head>
+<body>
+    <h1>todo app</h1>
+<div class="container">
+    
+    <div>
+        <div>
+            <label for="task" class="form-label mb-2">Taks: </label>
+            <input type="text" class="form-control w-25" id="task" placeholder="Add a task: ">
+            <button class="btn-solid theme-primary" id="task_btn">Add Task</button>
+        </div>
+    </div>
+
+    <br><br><br>
+
+    <table class="table w-75 table-striped">
+        <thead>
+            <tr>
+                <th>Task</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="task_list">
+            
+        </tbody>
+    </table>
+
+</div>
+</body>
+<script src="script.js"></script>
+</html>

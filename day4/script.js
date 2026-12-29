@@ -24,3 +24,4 @@ btn.addEventListener("click", function () {
     console.log(usr_name.value);
     console.log(age.value);
 });
+
